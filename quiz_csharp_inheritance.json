@@ -1,0 +1,317 @@
+{
+  "title": "C# — Успадкування та поліморфізм",
+  "questions": [
+    {
+      "text": "Яке основне призначення механізму успадкування?",
+      "options": [
+        "Повторне використання та розширення функціональності наявних класів",
+        "Видалення непотрібних класів",
+        "Приховування всіх методів класу",
+        "Зменшення кількості об’єктів у пам’яті",
+        "Автоматичне перетворення класів на структури"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Від якого класу за замовчуванням успадковуються класи в C#?",
+      "options": [
+        "System.Object",
+        "System.Class",
+        "System.Type",
+        "System.Base",
+        "System.ValueType"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Скільки базових класів може безпосередньо успадковувати один клас у C#?",
+      "options": [
+        "Один",
+        "Два",
+        "Необмежену кількість",
+        "Жодного, навіть неявно",
+        "Три"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Який синтаксис успадкування класів є правильним?",
+      "options": [
+        "class Employee : Human",
+        "class Employee extends Human",
+        "class Employee inherits Human",
+        "class Employee -> Human",
+        "class Employee implements Human"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Який модифікатор доступу дозволяє звертатися до поля всередині класу та його класів-спадкоємців, але не з довільного зовнішнього коду?",
+      "options": [
+        "protected",
+        "private",
+        "public",
+        "static",
+        "internal"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "У якій послідовності виконуються тіла конструкторів під час створення об’єкта похідного класу?",
+      "options": [
+        "Спочатку базового, потім похідного класу",
+        "Спочатку похідного, потім базового класу",
+        "Одночасно",
+        "Виконується тільки конструктор похідного класу",
+        "Виконується тільки конструктор базового класу"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Для чого використовується ключове слово base?",
+      "options": [
+        "Для звернення до доступних членів та конструкторів базового класу",
+        "Для створення абстрактного класу",
+        "Для видалення об’єкта",
+        "Для заборони успадкування",
+        "Для виклику іншого конструктора поточного класу"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Яке ключове слово використовується для явного приховування методу базового класу?",
+      "options": [
+        "new",
+        "override",
+        "virtual",
+        "abstract",
+        "sealed"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Яке ключове слово забороняє успадковувати клас?",
+      "options": [
+        "sealed",
+        "private",
+        "virtual",
+        "abstract",
+        "protected"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що поверне оператор as, якщо приведення до відповідного класу неможливе?",
+      "options": [
+        "null",
+        "false",
+        "0",
+        "Порожній рядок",
+        "Новий екземпляр цільового класу"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Який тип даних повертає оператор is при перевірці сумісності типів?",
+      "options": [
+        "bool",
+        "string",
+        "object",
+        "int",
+        "Type"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що може відбутися під час некоректного явного приведення посилального типу?",
+      "options": [
+        "Виникне виняткова ситуація на етапі виконання",
+        "Автоматично створиться новий об’єкт",
+        "Завжди повернеться null",
+        "Об’єкт буде видалено",
+        "Тип об’єкта автоматично зміниться"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Які ключові слова використовуються для оголошення віртуального методу та його перевизначення?",
+      "options": [
+        "virtual та override",
+        "static та private",
+        "new та base",
+        "public та sealed",
+        "internal та protected"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Коли визначається реалізація віртуального методу, яка буде викликана при пізньому зв’язуванні?",
+      "options": [
+        "Під час виконання програми",
+        "Під час написання коду",
+        "Під час оголошення змінної",
+        "Під час створення проєкту",
+        "Під час компіляції програми"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Які члени класу не можуть бути оголошені віртуальними?",
+      "options": [
+        "Поля та статичні методи класу",
+        "Звичайні нестатичні методи",
+        "Публічні нестатичні методи",
+        "Захищені нестатичні методи",
+        "Нестатичні публічні властивості"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Як заборонити подальше перевизначення вже перевизначеного віртуального методу?",
+      "options": [
+        "public sealed override void Print()",
+        "public static override void Print()",
+        "public abstract override void Print()",
+        "public new virtual void Print()",
+        "public override void Print()"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Чи можна безпосередньо створити екземпляр абстрактного класу?",
+      "options": [
+        "Ні",
+        "Так, завжди",
+        "Так, якщо він має конструктор",
+        "Так, якщо всі його поля публічні",
+        "Так, якщо він має статичний метод"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що має зробити неабстрактний клас-спадкоємець з успадкованими абстрактними методами, які ще не реалізовані?",
+      "options": [
+        "Реалізувати їх за допомогою override",
+        "Видалити їх",
+        "Оголосити їх статичними",
+        "Приховати їх за допомогою new",
+        "Залишити їх без реалізації"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Який метод класу Object повертає рядкове представлення об’єкта?",
+      "options": [
+        "ToString()",
+        "GetType()",
+        "Equals()",
+        "GetHashCode()",
+        "MemberwiseClone()"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Який метод дозволяє отримати інформацію про фактичний тип об’єкта?",
+      "options": [
+        "GetType()",
+        "ToString()",
+        "Finalize()",
+        "MemberwiseClone()",
+        "GetHashCode()"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що буде виведено на екран?\n\nclass Human\n{\n    public virtual void Print()\n    {\n        Console.WriteLine(\"Human\");\n    }\n}\nclass Employee : Human\n{\n    public override void Print()\n    {\n        Console.WriteLine(\"Employee\");\n    }\n}\n\nКод у Main():\nHuman person = new Employee();\nperson.Print();",
+      "options": [
+        "Employee",
+        "Human",
+        "Human Employee",
+        "Помилка компіляції",
+        "Нічого не буде виведено"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що буде виведено на екран?\n\nclass A\n{\n    public void Show()\n    {\n        Console.WriteLine(\"A\");\n    }\n}\nclass B : A\n{\n    public new void Show()\n    {\n        Console.WriteLine(\"B\");\n    }\n}\n\nКод у Main():\nA obj = new B();\nobj.Show();",
+      "options": [
+        "A",
+        "B",
+        "A B",
+        "Помилка компіляції",
+        "Нічого не буде виведено"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що буде виведено на екран?\n\nclass A\n{\n    public A()\n    {\n        Console.Write(\"A\");\n    }\n}\nclass B : A\n{\n    public B()\n    {\n        Console.Write(\"B\");\n    }\n}\n\nКод у Main():\nB obj = new B();",
+      "options": [
+        "AB",
+        "B",
+        "BA",
+        "A",
+        "Помилка компіляції"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    },
+    {
+      "text": "Що відбудеться під час компіляції наведеного коду?\n\nabstract class Figure\n{\n    public abstract double Area();\n}\nclass Circle : Figure\n{\n    public double Radius { get; set; }\n}",
+      "options": [
+        "Виникне помилка компіляції, оскільки не реалізовано метод Area()",
+        "Код успішно скомпілюється",
+        "Метод Area() автоматично повертатиме 0",
+        "Клас Circle автоматично стане абстрактним",
+        "Помилка виникне тільки під час виклику Area()"
+      ],
+      "correctIndex": 0,
+      "shuffleOptions": true,
+      "points": 1
+    }
+  ]
+}
